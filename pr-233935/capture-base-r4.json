@@ -1,0 +1,85 @@
+{
+  "label": "base-r4",
+  "port": 19651,
+  "repo": "/home/code/github/openclaw-wt/openclaw-wt-561",
+  "scenarios": {
+    "long-name": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"30b9c3d8-c9e8-44ca-84c5-d90326f1196c\",\n    \"title\": \"Proof card for long-name\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798376180302,\n    \"updatedAt\": 1798376180302,\n    \"events\": [\n      {\n        \"id\": \"f03d"
+      },
+      "extraCards": [
+        {
+          "agentId": "reviewer",
+          "code": 0,
+          "out": "{\n  \"card\": {\n    \"id\": \"f96d6062-eaf1-46c5-8a42-5c44ed3a1a3d\",\n    \"title\": \"Proof card for long-name reviewer\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 2000"
+        }
+      ],
+      "ready": true,
+      "dashboardOk": true,
+      "dashboardReason": null,
+      "dashboardAttempts": 2,
+      "browserUrlPort": "19651",
+      "gotoStatus": 200,
+      "toolbarScopeTriggerAriaBefore": "Filter by agent: Morgan",
+      "desktopScopeOptions": [
+        "All agents",
+        "Morgan",
+        "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)",
+        "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)"
+      ],
+      "desktopScopeOptionValues": [
+        "",
+        "main",
+        "editor",
+        "reviewer"
+      ],
+      "selections": [
+        {
+          "desktop": {
+            "value": "editor",
+            "triggerAria": "Filter by agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)",
+            "triggerLabel": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)"
+          },
+          "mobile": {
+            "present": true,
+            "label": "Agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)",
+            "removeAria": "Remove filter: Agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)"
+          },
+          "popoverAria": "Filter by agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)",
+          "popoverLabels": [
+            "All agents",
+            "Morgan",
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)",
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)"
+          ]
+        },
+        {
+          "desktop": {
+            "value": "reviewer",
+            "triggerAria": "Filter by agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)",
+            "triggerLabel": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)"
+          },
+          "mobile": {
+            "present": true,
+            "label": "Agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)",
+            "removeAria": "Remove filter: Agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)"
+          },
+          "popoverAria": "Filter by agent: WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)",
+          "popoverLabels": [
+            "All agents",
+            "Morgan",
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (editor)",
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW (reviewer)"
+          ]
+        }
+      ],
+      "rosterSeen": {
+        "agentsList": false,
+        "systemIds": [],
+        "agentRows": []
+      }
+    }
+  },
+  "version": "OpenClaw 2026.12.21 (6334163)"
+}
