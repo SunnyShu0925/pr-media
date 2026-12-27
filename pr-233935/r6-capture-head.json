@@ -1,0 +1,311 @@
+{
+  "label": "head-r6",
+  "port": 19689,
+  "repo": "/home/code/github/openclaw-wt/openclaw-wt-561",
+  "scenarios": {
+    "light-long": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"9c197f76-650b-498f-98be-b32ee764fa34\",\n    \"title\": \"Proof card for light-long\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"c"
+      },
+      "ready": true,
+      "dashboardOk": true,
+      "gotoStatus": 200,
+      "beforeSelect": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 110,
+          "height": 26
+        },
+        "label": {
+          "x": 997,
+          "y": 159,
+          "width": 44,
+          "height": 19
+        },
+        "labelText": "Morgan",
+        "triggerAria": "Filter by agent: Morgan",
+        "overflow": {
+          "scrollWidth": 44,
+          "clientWidth": 44,
+          "scrollHeight": 19,
+          "clientHeight": 19,
+          "whiteSpace": "normal",
+          "overflow": "hidden"
+        },
+        "triggerStyle": {
+          "height": "26px",
+          "minHeight": "26px",
+          "overflow": "visible"
+        },
+        "theme": {
+          "mode": "light",
+          "themeId": "claw"
+        },
+        "toolbar": {
+          "x": 342,
+          "y": 104,
+          "width": 918,
+          "height": 82
+        }
+      },
+      "afterSelect": {
+        "trigger": {
+          "x": 963,
+          "y": 150,
+          "width": 200,
+          "height": 130
+        },
+        "label": {
+          "x": 997,
+          "y": 150,
+          "width": 134,
+          "height": 130
+        },
+        "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "triggerAria": "Filter by agent: Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "overflow": {
+          "scrollWidth": 146,
+          "clientWidth": 134,
+          "scrollHeight": 130,
+          "clientHeight": 130,
+          "whiteSpace": "normal",
+          "overflow": "hidden"
+        },
+        "triggerStyle": {
+          "height": "130.156px",
+          "minHeight": "26px",
+          "overflow": "visible"
+        },
+        "theme": {
+          "mode": "light",
+          "themeId": "claw"
+        },
+        "toolbar": {
+          "x": 342,
+          "y": 104,
+          "width": 918,
+          "height": 176
+        }
+      },
+      "afterSelectB": {
+        "trigger": {
+          "x": 963,
+          "y": 150,
+          "width": 200,
+          "height": 130
+        },
+        "label": {
+          "x": 997,
+          "y": 150,
+          "width": 134,
+          "height": 130
+        },
+        "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb)",
+        "triggerAria": "Filter by agent: Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb)",
+        "overflow": {
+          "scrollWidth": 146,
+          "clientWidth": 134,
+          "scrollHeight": 130,
+          "clientHeight": 130,
+          "whiteSpace": "normal",
+          "overflow": "hidden"
+        },
+        "triggerStyle": {
+          "height": "130.156px",
+          "minHeight": "26px",
+          "overflow": "visible"
+        },
+        "theme": {
+          "mode": "light",
+          "themeId": "claw"
+        },
+        "toolbar": {
+          "x": 342,
+          "y": 104,
+          "width": 918,
+          "height": 176
+        }
+      },
+      "gatewayLogTail": "workerHeapSource=cached\n[gateway] startup phase: gateway.server-start-import starting total=16722.9ms\n[gateway] startup phase: gateway.server-start-import 1748.1ms total=18471.1ms start=16722.9ms rssMb=716.7 heapUsedMb=255.5 workers=7 workerHeapSamples=6/7 workerHeapMb=254.9 workerHeapSource=cached\n"
+    },
+    "dark-short": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"539c5f88-ef25-42b1-bd00-864545c0407e\",\n    \"title\": \"Proof card for dark-short\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"c"
+      },
+      "ready": true,
+      "dashboardOk": true,
+      "gotoStatus": 200,
+      "beforeSelect": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 110,
+          "height": 26
+        },
+        "label": {
+          "x": 997,
+          "y": 159,
+          "width": 44,
+          "height": 19
+        },
+        "labelText": "Morgan",
+        "triggerAria": "Filter by agent: Morgan",
+        "overflow": {
+          "scrollWidth": 44,
+          "clientWidth": 44,
+          "scrollHeight": 19,
+          "clientHeight": 19,
+          "whiteSpace": "normal",
+          "overflow": "hidden"
+        },
+        "triggerStyle": {
+          "height": "26px",
+          "minHeight": "26px",
+          "overflow": "visible"
+        },
+        "theme": {
+          "mode": "dark",
+          "themeId": "claw"
+        },
+        "toolbar": {
+          "x": 342,
+          "y": 104,
+          "width": 918,
+          "height": 82
+        }
+      },
+      "afterSelect": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 110,
+          "height": 26
+        },
+        "label": {
+          "x": 997,
+          "y": 159,
+          "width": 44,
+          "height": 19
+        },
+        "labelText": "Morgan",
+        "triggerAria": "Filter by agent: Morgan",
+        "overflow": {
+          "scrollWidth": 44,
+          "clientWidth": 44,
+          "scrollHeight": 19,
+          "clientHeight": 19,
+          "whiteSpace": "normal",
+          "overflow": "hidden"
+        },
+        "triggerStyle": {
+          "height": "26px",
+          "minHeight": "26px",
+          "overflow": "visible"
+        },
+        "theme": {
+          "mode": "dark",
+          "themeId": "claw"
+        },
+        "toolbar": {
+          "x": 342,
+          "y": 104,
+          "width": 918,
+          "height": 82
+        }
+      },
+      "gatewayLogTail": "workerHeapSource=cached\n[gateway] startup phase: gateway.server-start-import starting total=15489.0ms\n[gateway] startup phase: gateway.server-start-import 2266.1ms total=17755.0ms start=15489.0ms rssMb=712.7 heapUsedMb=241.0 workers=7 workerHeapSamples=6/7 workerHeapMb=253.4 workerHeapSource=cached\n"
+    },
+    "light-short": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"cda5c81d-2658-48e4-be04-f5f8eb9ca489\",\n    \"title\": \"Proof card for light-short\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \""
+      },
+      "ready": true,
+      "dashboardOk": true,
+      "gotoStatus": 200,
+      "beforeSelect": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 110,
+          "height": 26
+        },
+        "label": {
+          "x": 997,
+          "y": 159,
+          "width": 44,
+          "height": 19
+        },
+        "labelText": "Morgan",
+        "triggerAria": "Filter by agent: Morgan",
+        "overflow": {
+          "scrollWidth": 44,
+          "clientWidth": 44,
+          "scrollHeight": 19,
+          "clientHeight": 19,
+          "whiteSpace": "normal",
+          "overflow": "hidden"
+        },
+        "triggerStyle": {
+          "height": "26px",
+          "minHeight": "26px",
+          "overflow": "visible"
+        },
+        "theme": {
+          "mode": "light",
+          "themeId": "claw"
+        },
+        "toolbar": {
+          "x": 342,
+          "y": 104,
+          "width": 918,
+          "height": 82
+        }
+      },
+      "afterSelect": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 110,
+          "height": 26
+        },
+        "label": {
+          "x": 997,
+          "y": 159,
+          "width": 44,
+          "height": 19
+        },
+        "labelText": "Morgan",
+        "triggerAria": "Filter by agent: Morgan",
+        "overflow": {
+          "scrollWidth": 44,
+          "clientWidth": 44,
+          "scrollHeight": 19,
+          "clientHeight": 19,
+          "whiteSpace": "normal",
+          "overflow": "hidden"
+        },
+        "triggerStyle": {
+          "height": "26px",
+          "minHeight": "26px",
+          "overflow": "visible"
+        },
+        "theme": {
+          "mode": "light",
+          "themeId": "claw"
+        },
+        "toolbar": {
+          "x": 342,
+          "y": 104,
+          "width": 918,
+          "height": 82
+        }
+      },
+      "gatewayLogTail": "workerHeapSource=cached\n[gateway] startup phase: gateway.server-start-import starting total=20933.4ms\n[gateway] startup phase: gateway.server-start-import 2297.5ms total=23230.9ms start=20933.4ms rssMb=711.9 heapUsedMb=248.4 workers=7 workerHeapSamples=6/7 workerHeapMb=254.1 workerHeapSource=cached\n"
+    }
+  },
+  "version": "OpenClaw 2026.12.21 (3df21cd)"
+}
