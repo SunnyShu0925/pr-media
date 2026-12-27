@@ -1,0 +1,212 @@
+{
+  "suffix-a": {
+    "textLength": 92,
+    "suffixChar": "a",
+    "suffixRect": {
+      "x": 1006.625,
+      "y": 216.5625,
+      "w": 5.78125,
+      "h": 15
+    },
+    "closeRect": {
+      "x": 1012.390625,
+      "y": 216.5625,
+      "w": 5.09375,
+      "h": 15
+    },
+    "triggerRect": {
+      "x": 963.4375,
+      "y": 104,
+      "w": 200,
+      "h": 130.15625
+    },
+    "labelRect": {
+      "x": 997.4375,
+      "y": 104,
+      "w": 134,
+      "h": 130.15625
+    },
+    "suffixInsideLabel": true,
+    "suffixInsideTrigger": true,
+    "closeInsideLabel": true,
+    "closeInsideTrigger": true,
+    "lines": [
+      {
+        "x": 997,
+        "y": 105,
+        "right": 1060,
+        "bottom": 120,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 124,
+        "right": 1073,
+        "bottom": 139,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 142,
+        "right": 1128,
+        "bottom": 157,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 161,
+        "right": 1143,
+        "bottom": 176,
+        "insideLabel": false,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 161,
+        "right": 1099,
+        "bottom": 176,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 179,
+        "right": 1124,
+        "bottom": 194,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 198,
+        "right": 1124,
+        "bottom": 213,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 217,
+        "right": 1017,
+        "bottom": 232,
+        "insideLabel": true,
+        "insideTrigger": true
+      }
+    ],
+    "labelStyle": {
+      "overflow": "hidden",
+      "scrollWidth": 146,
+      "clientWidth": 134,
+      "scrollHeight": 130,
+      "clientHeight": 130
+    }
+  },
+  "suffix-b": {
+    "textLength": 92,
+    "suffixChar": "b",
+    "suffixRect": {
+      "x": 1006.828125,
+      "y": 216.5625,
+      "w": 6.3125,
+      "h": 15
+    },
+    "closeRect": {
+      "x": 1013.125,
+      "y": 216.5625,
+      "w": 5.078125,
+      "h": 15
+    },
+    "triggerRect": {
+      "x": 963.4375,
+      "y": 104,
+      "w": 200,
+      "h": 130.15625
+    },
+    "labelRect": {
+      "x": 997.4375,
+      "y": 104,
+      "w": 134,
+      "h": 130.15625
+    },
+    "suffixInsideLabel": true,
+    "suffixInsideTrigger": true,
+    "closeInsideLabel": true,
+    "closeInsideTrigger": true,
+    "lines": [
+      {
+        "x": 997,
+        "y": 105,
+        "right": 1060,
+        "bottom": 120,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 124,
+        "right": 1073,
+        "bottom": 139,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 142,
+        "right": 1128,
+        "bottom": 157,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 161,
+        "right": 1143,
+        "bottom": 176,
+        "insideLabel": false,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 161,
+        "right": 1099,
+        "bottom": 176,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 179,
+        "right": 1124,
+        "bottom": 194,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 198,
+        "right": 1124,
+        "bottom": 213,
+        "insideLabel": true,
+        "insideTrigger": true
+      },
+      {
+        "x": 997,
+        "y": 217,
+        "right": 1018,
+        "bottom": 232,
+        "insideLabel": true,
+        "insideTrigger": true
+      }
+    ],
+    "labelStyle": {
+      "overflow": "hidden",
+      "scrollWidth": 146,
+      "clientWidth": 134,
+      "scrollHeight": 130,
+      "clientHeight": 130
+    }
+  }
+}
