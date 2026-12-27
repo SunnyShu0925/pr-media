@@ -1,0 +1,37 @@
+{
+  "seedCardCode": 0,
+  "frames": {
+    "desktop-scope-closed": {
+      "text": "Skip to main content\nAutomations\nCustomize\nUsage\n1 new notification\n1\nO\nOwner\nWorkboard\nWorkboard\nDefault board\nfix/561-workboard-agent-label-disambiguation\nAll boards\nNew board\nStart agents\nNew card\nAll\nTriage\nBacklog\nTodo\nScheduled\nReady\nRunning\nReview\nBlocked\nDone\nMorgan\nFilters\nNo cards match this view\nTry fewer filters or a different search.\nConnected",
+      "containsToken": false,
+      "containsSecretLike": false,
+      "containsLocalPath": false
+    },
+    "desktop-scope-open": {
+      "text": "Skip to main content\nAutomations\nCustomize\nUsage\n1 new notification\n1\nO\nOwner\nWorkboard\nWorkboard\nDefault board\nfix/561-workboard-agent-label-disambiguation\nAll boards\nNew board\nStart agents\nNew card\nAll\nTriage\nBacklog\nTodo\nScheduled\nReady\nRunning\nReview\nBlocked\nDone\nMorgan\nAll agents\nMorgan\nopenclaw\nWriter\nFilters\nNo cards match this view\nTry fewer filters or a different search.\nConnected",
+      "containsToken": false,
+      "containsSecretLike": false,
+      "containsLocalPath": false
+    },
+    "desktop-scope-selected": {
+      "text": "Skip to main content\nAutomations\nCustomize\nUsage\n1 new notification\n1\nO\nOwner\nWorkboard\nWorkboard\nDefault board\nfix/561-workboard-agent-label-disambiguation\nAll boards\nNew board\nStart agents\nNew card\nAll\nTriage\nBacklog\nTodo\nScheduled\nReady\nRunning\nReview\nBlocked\nDone\nopenclaw\nFilters\nTriage\n0\nNew card\nBacklog\n0\nNew card\nTodo\n1\nProof card for audit\nopenclaw\njust now\nNew card\nScheduled\n0\nNew card\nReady\n0\nNew card\nRunning\n0\nNew card\nReview\n0\nNew card\nBlocked\n0\nNew card\nDone\n0\nNew card\nConnected",
+      "containsToken": false,
+      "containsSecretLike": false,
+      "containsLocalPath": false
+    },
+    "mobile-chip": {
+      "text": "Skip to main content\nWorkboard\nAutomations\nCustomize\nUsage\n1 new notification\n1\nO\nOwner\nWorkboard\nWorkboard\nDefault board\nfix/561-workboard-agent-label-disambiguation\nAll boards\nNew board\nNew card\nAll work\nFilters\nAgent: openclaw\nTriage\n0\nNew card\nBacklog\n0\nNew card\nTodo\n1\nProof card for audit\nopenclaw\njust now\nNew card\nScheduled\n0\nNew card\nReady\n0\nNew card\nRunning\n0\nNew card\nReview\n0\nNew card\nBlocked\n0\nNew card\nDone\n0\nNew card\nConnected",
+      "containsToken": false,
+      "containsSecretLike": false,
+      "containsLocalPath": false
+    },
+    "mobile-filter-popover-scope-open": {
+      "text": "Skip to main content\nWorkboard\nAutomations\nCustomize\nUsage\n1 new notification\n1\nO\nOwner\nWorkboard\nWorkboard\nDefault board\nfix/561-workboard-agent-label-disambiguation\nAll boards\nNew board\nNew card\nAll work\nFilters\nFilters\nAgent\nopenclaw\nFilter by agent\nAll agents\nMorgan\nopenclaw\nWriter\nLayout\nColumns\nList\nDensity\nComfortable\nCompact\nEmpty columns\nShow\nCollapse\nHide\nPriority\nLow\n0\nNormal\n1\nHigh\n0\nUrgent\n0\nNeeds attention\nNo recent activity\n0\nDone without evidence\n0\nDone cards\nAll time\nShow archived\nAgent: openclaw\nTriage\n0\nNew card\nBacklog\n0\nNew card\nTodo\n1\nProof card for audit\nopenclaw\njust now\nNew card\nScheduled\n0\nNew card\nReady\n0\nNew card\nRunning\n0\nNew card\nReview\n0\nNew card\nBlocked\n0\nNew card\nDone\n0\nNew card\nConnected",
+      "containsToken": false,
+      "containsSecretLike": false,
+      "containsLocalPath": false
+    }
+  },
+  "ready": true,
+  "allFramesClean": true
+}

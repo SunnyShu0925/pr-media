@@ -1,0 +1,87 @@
+{
+  "label": "base",
+  "port": 19641,
+  "repo": "workboard plugin source tree",
+  "scenarios": {
+    "same-name": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"0fffb489-9fec-4b95-9fa3-f27c21a5fd87\",\n    \"title\": \"Proof card for same-name\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798361202671,\n    \"updatedAt\": 1798361202671,\n    \"events\": [\n      {\n        \"id\": \"de23"
+      },
+      "ready": true,
+      "dashboardOk": true,
+      "dashboardReason": null,
+      "dashboardAttempts": 1,
+      "browserUrlPort": "19641",
+      "gotoStatus": 200,
+      "toolbarScopeTriggerAriaBefore": "Filter by agent: Morgan",
+      "desktopScopeOptions": [
+        "All agents",
+        "Morgan",
+        "Riley",
+        "Riley",
+        "Writer"
+      ],
+      "toolbarScopeTriggerAriaAfter": "Filter by agent: Riley",
+      "toolbarScopeLabelAfter": "Riley",
+      "mobileChipLabel": "Agent: Riley",
+      "mobileChipRemoveAria": "Remove filter: Agent: Riley",
+      "mobilePopoverTriggerAria": "Filter by agent: Riley",
+      "mobilePopoverScopeOptions": [
+        "All agents",
+        "Morgan",
+        "Riley",
+        "Riley",
+        "Writer"
+      ],
+      "rosterSeen": {
+        "agentsList": false,
+        "systemIds": [],
+        "agentRows": []
+      }
+    },
+    "system-row": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"9662e284-1398-47c1-ab42-bb5750c8ae27\",\n    \"title\": \"Proof card for system-row\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798361266976,\n    \"updatedAt\": 1798361266976,\n    \"events\": [\n      {\n        \"id\": \"d4c"
+      },
+      "ready": true,
+      "dashboardOk": true,
+      "dashboardReason": null,
+      "dashboardAttempts": 1,
+      "browserUrlPort": "19641",
+      "gotoStatus": 200,
+      "toolbarScopeTriggerAriaBefore": "Filter by agent: Morgan",
+      "desktopScopeOptions": [
+        "All agents",
+        "Morgan",
+        "openclaw",
+        "Writer"
+      ],
+      "toolbarScopeTriggerAriaAfter": "Filter by agent: openclaw",
+      "toolbarScopeLabelAfter": "openclaw",
+      "mobileChipLabel": "Agent: openclaw",
+      "mobileChipRemoveAria": "Remove filter: Agent: openclaw",
+      "mobilePopoverTriggerAria": "Filter by agent: openclaw",
+      "mobilePopoverScopeOptions": [
+        "All agents",
+        "Morgan",
+        "openclaw",
+        "Writer"
+      ],
+      "rosterSeen": {
+        "agentsList": true,
+        "systemIds": [
+          "openclaw"
+        ],
+        "agentRows": [
+          "main:agent:Morgan",
+          "editor:agent:openclaw",
+          "openclaw:system:",
+          "writer:agent:Writer"
+        ]
+      }
+    }
+  },
+  "version": "OpenClaw 2026.12.21 (0b321e8)"
+}
