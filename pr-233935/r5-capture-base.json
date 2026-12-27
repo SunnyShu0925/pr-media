@@ -1,0 +1,853 @@
+{
+  "label": "base-r5",
+  "port": 19683,
+  "repo": "/home/code/github/openclaw-wt/openclaw-wt-561",
+  "scenarios": {
+    "long-id": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"67f3393a-7c72-4b33-b20a-9f0883c2362b\",\n    \"title\": \"Proof card for long-id\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798398172318,\n    \"updatedAt\": 1798398172318,\n    \"events\": [\n      {\n        \"id\": \"6aa995"
+      },
+      "ready": true,
+      "dashboardOk": true,
+      "gotoStatus": 200,
+      "scopeOpen": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 110,
+          "height": 26
+        },
+        "menu": {
+          "x": 753,
+          "y": 185,
+          "width": 320,
+          "height": 126
+        },
+        "options": [
+          {
+            "value": "",
+            "text": "All agents",
+            "row": {
+              "x": 757,
+              "y": 189,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 194,
+              "width": 58,
+              "height": 19
+            }
+          },
+          {
+            "value": "main",
+            "text": "Morgan",
+            "row": {
+              "x": 757,
+              "y": 219,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 224,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+            "text": "Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+            "row": {
+              "x": 757,
+              "y": 249,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 254,
+              "width": 260,
+              "height": 19
+            }
+          },
+          {
+            "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb",
+            "text": "Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb)",
+            "row": {
+              "x": 757,
+              "y": 279,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 284,
+              "width": 260,
+              "height": 19
+            }
+          }
+        ],
+        "searchInput": null
+      },
+      "selectedDesktop": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 286,
+          "height": 26
+        },
+        "triggerLabelText": "Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "triggerAria": "Filter by agent: Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "triggerLabel": {
+          "x": 997,
+          "y": 159,
+          "width": 220,
+          "height": 19
+        }
+      },
+      "modalOpen": {
+        "options": [
+          {
+            "value": "",
+            "text": "Morgan",
+            "row": {
+              "x": 317,
+              "y": 554,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 559,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "main",
+            "text": "Morgan",
+            "row": {
+              "x": 317,
+              "y": 584,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 589,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+            "text": "Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+            "row": {
+              "x": 317,
+              "y": 614,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 619,
+              "width": 246,
+              "height": 19
+            }
+          },
+          {
+            "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb",
+            "text": "Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb)",
+            "row": {
+              "x": 317,
+              "y": 644,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 649,
+              "width": 260,
+              "height": 19
+            }
+          }
+        ]
+      },
+      "mobileChip": {
+        "present": true,
+        "label": "Agent: Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "removeAria": "Remove filter: Agent: Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "chip": {
+          "x": 16,
+          "y": 209,
+          "width": 320,
+          "height": 30
+        },
+        "labelBox": {
+          "x": 26,
+          "y": 215,
+          "width": 280,
+          "height": 18
+        }
+      },
+      "mobilePopoverOpen": {
+        "trigger": {
+          "x": 16,
+          "y": 339,
+          "width": 568,
+          "height": 40
+        },
+        "options": [
+          {
+            "value": "",
+            "text": "All agents",
+            "row": {
+              "x": 16,
+              "y": 874,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 879,
+              "width": 58,
+              "height": 19
+            }
+          },
+          {
+            "value": "main",
+            "text": "Morgan",
+            "row": {
+              "x": 16,
+              "y": 904,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 909,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+            "text": "Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+            "row": {
+              "x": 16,
+              "y": 934,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 939,
+              "width": 502,
+              "height": 19
+            }
+          },
+          {
+            "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb",
+            "text": "Operations r… (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb)",
+            "row": {
+              "x": 16,
+              "y": 964,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 969,
+              "width": 516,
+              "height": 19
+            }
+          }
+        ]
+      },
+      "afterChipClear": {
+        "chipPresent": false,
+        "triggerAria": "Filter by agent: All agents"
+      },
+      "gatewayLogTail": "e starting total=12850.2ms\n[gateway] startup phase: cli.bootstrap.boot-lifecycle 37.7ms total=12887.9ms start=12850.2ms rssMb=733.3 heapUsedMb=175.5 workers=7 workerHeapSamples=6/7 workerHeapMb=253.6 workerHeapSource=cached\n[gateway] startup phase: gateway.server-start-import starting total=13319.4ms\n[gateway] startup phase: gateway.server-start-import 1621.0ms total=14940.4ms start=13319.4ms rssMb=796.1 heapUsedMb=255.0 workers=7 workerHeapSamples=6/7 workerHeapMb=253.6 workerHeapSource=cached\n"
+    },
+    "nine-search": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"d44360ad-f825-4930-b468-25932bb42907\",\n    \"title\": \"Proof card for nine-search\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798398239117,\n    \"updatedAt\": 1798398239117,\n    \"events\": [\n      {\n        \"id\": \"19"
+      },
+      "ready": true,
+      "dashboardOk": true,
+      "gotoStatus": 200,
+      "scopeOpen": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 110,
+          "height": 26
+        },
+        "menu": {
+          "x": 753,
+          "y": 185,
+          "width": 320,
+          "height": 340
+        },
+        "options": [
+          {
+            "value": "",
+            "text": "All agents",
+            "row": {
+              "x": 757,
+              "y": 223,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 228,
+              "width": 58,
+              "height": 19
+            }
+          },
+          {
+            "value": "main",
+            "text": "Morgan",
+            "row": {
+              "x": 757,
+              "y": 253,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 258,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "analyst",
+            "text": "Analyst",
+            "row": {
+              "x": 757,
+              "y": 283,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 288,
+              "width": 44,
+              "height": 19
+            }
+          },
+          {
+            "value": "designer",
+            "text": "Designer",
+            "row": {
+              "x": 757,
+              "y": 313,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 318,
+              "width": 53,
+              "height": 19
+            }
+          },
+          {
+            "value": "editor",
+            "text": "Operations r… (editor)",
+            "row": {
+              "x": 757,
+              "y": 343,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 348,
+              "width": 125,
+              "height": 19
+            }
+          },
+          {
+            "value": "ops",
+            "text": "Ops",
+            "row": {
+              "x": 757,
+              "y": 373,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 378,
+              "width": 24,
+              "height": 19
+            }
+          },
+          {
+            "value": "planner",
+            "text": "Planner",
+            "row": {
+              "x": 757,
+              "y": 403,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 408,
+              "width": 45,
+              "height": 19
+            }
+          },
+          {
+            "value": "reviewer",
+            "text": "Operations r… (reviewer)",
+            "row": {
+              "x": 757,
+              "y": 433,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 438,
+              "width": 141,
+              "height": 19
+            }
+          },
+          {
+            "value": "tester",
+            "text": "Tester",
+            "row": {
+              "x": 757,
+              "y": 463,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 468,
+              "width": 37,
+              "height": 19
+            }
+          },
+          {
+            "value": "writer",
+            "text": "Writer",
+            "row": {
+              "x": 757,
+              "y": 493,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 793,
+              "y": 498,
+              "width": 38,
+              "height": 19
+            }
+          }
+        ],
+        "searchInput": {
+          "x": 793,
+          "y": 190,
+          "width": 274,
+          "height": 18
+        }
+      },
+      "scopeSearch": {
+        "term": "reconciliation",
+        "options": []
+      },
+      "selectedDesktop": {
+        "trigger": {
+          "x": 963,
+          "y": 155,
+          "width": 186,
+          "height": 26
+        },
+        "triggerLabelText": "Operations r… (editor)",
+        "triggerAria": "Filter by agent: Operations r… (editor)",
+        "triggerLabel": {
+          "x": 997,
+          "y": 159,
+          "width": 120,
+          "height": 19
+        }
+      },
+      "modalOpen": {
+        "options": [
+          {
+            "value": "",
+            "text": "Morgan",
+            "row": {
+              "x": 317,
+              "y": 588,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 593,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "main",
+            "text": "Morgan",
+            "row": {
+              "x": 317,
+              "y": 618,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 623,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "analyst",
+            "text": "Analyst",
+            "row": {
+              "x": 317,
+              "y": 648,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 653,
+              "width": 44,
+              "height": 19
+            }
+          },
+          {
+            "value": "designer",
+            "text": "Designer",
+            "row": {
+              "x": 317,
+              "y": 678,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 683,
+              "width": 53,
+              "height": 19
+            }
+          },
+          {
+            "value": "editor",
+            "text": "Operations r… (editor)",
+            "row": {
+              "x": 317,
+              "y": 708,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 713,
+              "width": 125,
+              "height": 19
+            }
+          },
+          {
+            "value": "ops",
+            "text": "Ops",
+            "row": {
+              "x": 317,
+              "y": 738,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 743,
+              "width": 24,
+              "height": 19
+            }
+          },
+          {
+            "value": "planner",
+            "text": "Planner",
+            "row": {
+              "x": 317,
+              "y": 768,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 773,
+              "width": 45,
+              "height": 19
+            }
+          },
+          {
+            "value": "reviewer",
+            "text": "Operations r… (reviewer)",
+            "row": {
+              "x": 317,
+              "y": 798,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 803,
+              "width": 141,
+              "height": 19
+            }
+          },
+          {
+            "value": "tester",
+            "text": "Tester",
+            "row": {
+              "x": 317,
+              "y": 828,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 833,
+              "width": 37,
+              "height": 19
+            }
+          },
+          {
+            "value": "writer",
+            "text": "Writer",
+            "row": {
+              "x": 317,
+              "y": 858,
+              "width": 312,
+              "height": 28
+            },
+            "label": {
+              "x": 353,
+              "y": 863,
+              "width": 38,
+              "height": 19
+            }
+          }
+        ]
+      },
+      "modalSearch": {
+        "term": "reconciliation",
+        "options": []
+      },
+      "mobileChip": {
+        "present": true,
+        "label": "Agent: Operations r… (editor)",
+        "removeAria": "Remove filter: Agent: Operations r… (editor)",
+        "chip": {
+          "x": 16,
+          "y": 209,
+          "width": 193,
+          "height": 30
+        },
+        "labelBox": {
+          "x": 26,
+          "y": 215,
+          "width": 153,
+          "height": 18
+        }
+      },
+      "mobilePopoverOpen": {
+        "trigger": {
+          "x": 16,
+          "y": 339,
+          "width": 568,
+          "height": 40
+        },
+        "options": [
+          {
+            "value": "",
+            "text": "All agents",
+            "row": {
+              "x": 16,
+              "y": 694,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 699,
+              "width": 58,
+              "height": 19
+            }
+          },
+          {
+            "value": "main",
+            "text": "Morgan",
+            "row": {
+              "x": 16,
+              "y": 724,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 729,
+              "width": 46,
+              "height": 19
+            }
+          },
+          {
+            "value": "analyst",
+            "text": "Analyst",
+            "row": {
+              "x": 16,
+              "y": 754,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 759,
+              "width": 44,
+              "height": 19
+            }
+          },
+          {
+            "value": "designer",
+            "text": "Designer",
+            "row": {
+              "x": 16,
+              "y": 784,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 789,
+              "width": 53,
+              "height": 19
+            }
+          },
+          {
+            "value": "editor",
+            "text": "Operations r… (editor)",
+            "row": {
+              "x": 16,
+              "y": 814,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 819,
+              "width": 125,
+              "height": 19
+            }
+          },
+          {
+            "value": "ops",
+            "text": "Ops",
+            "row": {
+              "x": 16,
+              "y": 844,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 849,
+              "width": 24,
+              "height": 19
+            }
+          },
+          {
+            "value": "planner",
+            "text": "Planner",
+            "row": {
+              "x": 16,
+              "y": 874,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 879,
+              "width": 45,
+              "height": 19
+            }
+          },
+          {
+            "value": "reviewer",
+            "text": "Operations r… (reviewer)",
+            "row": {
+              "x": 16,
+              "y": 904,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 909,
+              "width": 141,
+              "height": 19
+            }
+          },
+          {
+            "value": "tester",
+            "text": "Tester",
+            "row": {
+              "x": 16,
+              "y": 934,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 939,
+              "width": 37,
+              "height": 19
+            }
+          },
+          {
+            "value": "writer",
+            "text": "Writer",
+            "row": {
+              "x": 16,
+              "y": 964,
+              "width": 568,
+              "height": 28
+            },
+            "label": {
+              "x": 52,
+              "y": 969,
+              "width": 38,
+              "height": 19
+            }
+          }
+        ]
+      },
+      "mobilePopoverSearch": {
+        "term": "reconciliation",
+        "options": []
+      },
+      "afterChipClear": {
+        "chipPresent": false,
+        "triggerAria": "Filter by agent: All agents"
+      },
+      "gatewayLogTail": "e starting total=13223.3ms\n[gateway] startup phase: cli.bootstrap.boot-lifecycle 86.3ms total=13309.6ms start=13223.3ms rssMb=746.2 heapUsedMb=188.8 workers=7 workerHeapSamples=6/7 workerHeapMb=254.4 workerHeapSource=cached\n[gateway] startup phase: gateway.server-start-import starting total=13885.1ms\n[gateway] startup phase: gateway.server-start-import 1817.0ms total=15702.1ms start=13885.1ms rssMb=739.2 heapUsedMb=268.9 workers=7 workerHeapSamples=6/7 workerHeapMb=254.4 workerHeapSource=cached\n"
+    }
+  },
+  "version": "OpenClaw 2026.12.21 (3f765e8)"
+}
