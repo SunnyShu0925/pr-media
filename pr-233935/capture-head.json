@@ -1,18 +1,18 @@
 {
   "label": "head",
-  "port": 19643,
-  "repo": "workboard plugin source tree",
+  "port": 19653,
+  "repo": "/home/code/github/openclaw-wt/openclaw-wt-561",
   "scenarios": {
     "same-name": {
       "seedCard": {
         "code": 0,
-        "stdout": "{\n  \"card\": {\n    \"id\": \"64d4d92e-2fac-411f-b33d-9ea730c6b25f\",\n    \"title\": \"Proof card for same-name\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798361425932,\n    \"updatedAt\": 1798361425932,\n    \"events\": [\n      {\n        \"id\": \"f1c5"
+        "stdout": "{\n  \"card\": {\n    \"id\": \"b67b6617-9b35-4945-acef-c0115b4f8857\",\n    \"title\": \"Proof card for same-name\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798367552619,\n    \"updatedAt\": 1798367552619,\n    \"events\": [\n      {\n        \"id\": \"589d"
       },
       "ready": true,
       "dashboardOk": true,
       "dashboardReason": null,
       "dashboardAttempts": 1,
-      "browserUrlPort": "19643",
+      "browserUrlPort": "19653",
       "gotoStatus": 200,
       "toolbarScopeTriggerAriaBefore": "Filter by agent: Morgan",
       "desktopScopeOptions": [
@@ -22,17 +22,34 @@
         "Riley (reviewer)",
         "Writer"
       ],
-      "toolbarScopeTriggerAriaAfter": "Filter by agent: Riley (editor)",
-      "toolbarScopeLabelAfter": "Riley (editor)",
-      "mobileChipLabel": "Agent: Riley (editor)",
-      "mobileChipRemoveAria": "Remove filter: Agent: Riley (editor)",
-      "mobilePopoverTriggerAria": "Filter by agent: Riley (editor)",
-      "mobilePopoverScopeOptions": [
-        "All agents",
-        "Morgan",
-        "Riley (editor)",
-        "Riley (reviewer)",
-        "Writer"
+      "desktopScopeOptionValues": [
+        "",
+        "main",
+        "editor",
+        "reviewer",
+        "writer"
+      ],
+      "selections": [
+        {
+          "desktop": {
+            "value": "editor",
+            "triggerAria": "Filter by agent: Riley (editor)",
+            "triggerLabel": "Riley (editor)"
+          },
+          "mobile": {
+            "present": true,
+            "label": "Agent: Riley (editor)",
+            "removeAria": "Remove filter: Agent: Riley (editor)"
+          },
+          "popoverAria": "Filter by agent: Riley (editor)",
+          "popoverLabels": [
+            "All agents",
+            "Morgan",
+            "Riley (editor)",
+            "Riley (reviewer)",
+            "Writer"
+          ]
+        }
       ],
       "rosterSeen": {
         "agentsList": false,
@@ -43,13 +60,13 @@
     "system-row": {
       "seedCard": {
         "code": 0,
-        "stdout": "{\n  \"card\": {\n    \"id\": \"4b59dd6f-04c3-4ab8-9aa0-2f5eeb8ad413\",\n    \"title\": \"Proof card for system-row\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798361480331,\n    \"updatedAt\": 1798361480331,\n    \"events\": [\n      {\n        \"id\": \"f6e"
+        "stdout": "{\n  \"card\": {\n    \"id\": \"7e369a80-c2f8-41da-93e4-46bb42d8ddcb\",\n    \"title\": \"Proof card for system-row\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798367622972,\n    \"updatedAt\": 1798367622972,\n    \"events\": [\n      {\n        \"id\": \"286"
       },
       "ready": true,
       "dashboardOk": true,
       "dashboardReason": null,
       "dashboardAttempts": 1,
-      "browserUrlPort": "19643",
+      "browserUrlPort": "19653",
       "gotoStatus": 200,
       "toolbarScopeTriggerAriaBefore": "Filter by agent: Morgan",
       "desktopScopeOptions": [
@@ -58,16 +75,32 @@
         "openclaw",
         "Writer"
       ],
-      "toolbarScopeTriggerAriaAfter": "Filter by agent: openclaw",
-      "toolbarScopeLabelAfter": "openclaw",
-      "mobileChipLabel": "Agent: openclaw",
-      "mobileChipRemoveAria": "Remove filter: Agent: openclaw",
-      "mobilePopoverTriggerAria": "Filter by agent: openclaw",
-      "mobilePopoverScopeOptions": [
-        "All agents",
-        "Morgan",
-        "openclaw",
-        "Writer"
+      "desktopScopeOptionValues": [
+        "",
+        "main",
+        "editor",
+        "writer"
+      ],
+      "selections": [
+        {
+          "desktop": {
+            "value": "editor",
+            "triggerAria": "Filter by agent: openclaw",
+            "triggerLabel": "openclaw"
+          },
+          "mobile": {
+            "present": true,
+            "label": "Agent: openclaw",
+            "removeAria": "Remove filter: Agent: openclaw"
+          },
+          "popoverAria": "Filter by agent: openclaw",
+          "popoverLabels": [
+            "All agents",
+            "Morgan",
+            "openclaw",
+            "Writer"
+          ]
+        }
       ],
       "rosterSeen": {
         "agentsList": true,
@@ -80,6 +113,87 @@
           "openclaw:system:",
           "writer:agent:Writer"
         ]
+      }
+    },
+    "sentinel-ids": {
+      "seedCard": {
+        "code": 0,
+        "stdout": "{\n  \"card\": {\n    \"id\": \"d9e8a8d0-1783-4458-8850-b0cecae71a57\",\n    \"title\": \"Proof card for sentinel-ids\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n    \"createdAt\": 1798367682365,\n    \"updatedAt\": 1798367682365,\n    \"events\": [\n      {\n        \"id\": \"0"
+      },
+      "extraCards": [
+        {
+          "agentId": "default",
+          "code": 0,
+          "out": "{\n  \"card\": {\n    \"id\": \"dffa5d62-9f3e-4770-bbab-aa56d7cbf380\",\n    \"title\": \"Proof card for sentinel-ids default\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 20"
+        }
+      ],
+      "ready": true,
+      "dashboardOk": true,
+      "dashboardReason": null,
+      "dashboardAttempts": 1,
+      "browserUrlPort": "19653",
+      "gotoStatus": 200,
+      "toolbarScopeTriggerAriaBefore": "Filter by agent: Morgan",
+      "desktopScopeOptions": [
+        "All agents",
+        "Morgan",
+        "Riley (all)",
+        "Riley (default)",
+        "Writer"
+      ],
+      "desktopScopeOptionValues": [
+        "",
+        "main",
+        "all",
+        "default",
+        "writer"
+      ],
+      "selections": [
+        {
+          "desktop": {
+            "value": "all",
+            "triggerAria": "Filter by agent: Riley (all)",
+            "triggerLabel": "Riley (all)"
+          },
+          "mobile": {
+            "present": true,
+            "label": "Agent: Riley (all)",
+            "removeAria": "Remove filter: Agent: Riley (all)"
+          },
+          "popoverAria": "Filter by agent: Riley (all)",
+          "popoverLabels": [
+            "All agents",
+            "Morgan",
+            "Riley (all)",
+            "Riley (default)",
+            "Writer"
+          ]
+        },
+        {
+          "desktop": {
+            "value": "default",
+            "triggerAria": "Filter by agent: Riley (default)",
+            "triggerLabel": "Riley (default)"
+          },
+          "mobile": {
+            "present": true,
+            "label": "Agent: Riley (default)",
+            "removeAria": "Remove filter: Agent: Riley (default)"
+          },
+          "popoverAria": "Filter by agent: Riley (default)",
+          "popoverLabels": [
+            "All agents",
+            "Morgan",
+            "Riley (all)",
+            "Riley (default)",
+            "Writer"
+          ]
+        }
+      ],
+      "rosterSeen": {
+        "agentsList": false,
+        "systemIds": [],
+        "agentRows": []
       }
     }
   },
