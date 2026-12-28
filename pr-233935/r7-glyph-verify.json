@@ -1,0 +1,731 @@
+{
+  "round": "r7",
+  "headSha": "2ca3d991cbfa51024ca0859da3c614548c439858",
+  "method": "Range.getBoundingClientRect per character (probe-clip-index-r7g)",
+  "engines": {
+    "chromium": {
+      "lightLongA": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 997.4,
+          "right": 1131.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 134,
+          "h": 130.2
+        },
+        "triggerRect": {
+          "x": 963.4,
+          "right": 1163.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 200,
+          "h": 130.2
+        },
+        "scrollWidth": 134,
+        "clientWidth": 134,
+        "lines": [
+          {
+            "y": 151,
+            "first": 0,
+            "last": 10,
+            "maxRight": 1060.1,
+            "chars": "Operations ",
+            "outBy": -71.3
+          },
+          {
+            "y": 170,
+            "first": 11,
+            "last": 25,
+            "maxRight": 1073.9,
+            "chars": "reconciliation ",
+            "outBy": -57.5
+          },
+          {
+            "y": 188,
+            "first": 26,
+            "last": 39,
+            "maxRight": 1124.7,
+            "chars": "(wwwwwwwwwwwww",
+            "outBy": -6.7
+          },
+          {
+            "y": 207,
+            "first": 40,
+            "last": 53,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 225,
+            "first": 54,
+            "last": 67,
+            "maxRight": 1126.4,
+            "chars": "wwwxwwwwwwwwww",
+            "outBy": -5
+          },
+          {
+            "y": 244,
+            "first": 68,
+            "last": 81,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 263,
+            "first": 82,
+            "last": 91,
+            "maxRight": 1084.2,
+            "chars": "wwwwwwwwa)",
+            "outBy": -47.2
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "x",
+          "left": 1025.6,
+          "right": 1032.5,
+          "top": 225.4,
+          "bottom": 240.4,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      },
+      "lightLongB": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 997.4,
+          "right": 1131.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 134,
+          "h": 130.2
+        },
+        "triggerRect": {
+          "x": 963.4,
+          "right": 1163.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 200,
+          "h": 130.2
+        },
+        "scrollWidth": 134,
+        "clientWidth": 134,
+        "lines": [
+          {
+            "y": 151,
+            "first": 0,
+            "last": 10,
+            "maxRight": 1060.1,
+            "chars": "Operations ",
+            "outBy": -71.3
+          },
+          {
+            "y": 170,
+            "first": 11,
+            "last": 25,
+            "maxRight": 1073.9,
+            "chars": "reconciliation ",
+            "outBy": -57.5
+          },
+          {
+            "y": 188,
+            "first": 26,
+            "last": 39,
+            "maxRight": 1124.7,
+            "chars": "(wwwwwwwwwwwww",
+            "outBy": -6.7
+          },
+          {
+            "y": 207,
+            "first": 40,
+            "last": 53,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 225,
+            "first": 54,
+            "last": 67,
+            "maxRight": 1126,
+            "chars": "wwwywwwwwwwwww",
+            "outBy": -5.4
+          },
+          {
+            "y": 244,
+            "first": 68,
+            "last": 81,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 263,
+            "first": 82,
+            "last": 91,
+            "maxRight": 1084.2,
+            "chars": "wwwwwwwwa)",
+            "outBy": -47.2
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "y",
+          "left": 1025.6,
+          "right": 1032,
+          "top": 225.4,
+          "bottom": 240.4,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      },
+      "phoneLongA": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 51,
+          "right": 243,
+          "y": 229.4,
+          "bottom": 378.2,
+          "w": 192,
+          "h": 148.8
+        },
+        "triggerRect": {
+          "x": 16,
+          "right": 584,
+          "y": 228.4,
+          "bottom": 379.2,
+          "w": 568,
+          "h": 150.8
+        },
+        "scrollWidth": 192,
+        "clientWidth": 192,
+        "lines": [
+          {
+            "y": 231,
+            "first": 0,
+            "last": 25,
+            "maxRight": 239.6,
+            "chars": "Operations reconciliation ",
+            "outBy": -3.4
+          },
+          {
+            "y": 256,
+            "first": 26,
+            "last": 40,
+            "maxRight": 233.2,
+            "chars": "(wwwwwwwwwwwwww",
+            "outBy": -9.8
+          },
+          {
+            "y": 281,
+            "first": 41,
+            "last": 55,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 306,
+            "first": 56,
+            "last": 70,
+            "maxRight": 235.5,
+            "chars": "wxwwwwwwwwwwwww",
+            "outBy": -7.5
+          },
+          {
+            "y": 331,
+            "first": 71,
+            "last": 85,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 355,
+            "first": 86,
+            "last": 91,
+            "maxRight": 116.6,
+            "chars": "wwwwa)",
+            "outBy": -126.4
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "x",
+          "left": 63.5,
+          "right": 72.6,
+          "top": 305.8,
+          "bottom": 325.8,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      },
+      "phoneLongB": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 51,
+          "right": 243,
+          "y": 229.4,
+          "bottom": 378.2,
+          "w": 192,
+          "h": 148.8
+        },
+        "triggerRect": {
+          "x": 16,
+          "right": 584,
+          "y": 228.4,
+          "bottom": 379.2,
+          "w": 568,
+          "h": 150.8
+        },
+        "scrollWidth": 192,
+        "clientWidth": 192,
+        "lines": [
+          {
+            "y": 231,
+            "first": 0,
+            "last": 25,
+            "maxRight": 239.6,
+            "chars": "Operations reconciliation ",
+            "outBy": -3.4
+          },
+          {
+            "y": 256,
+            "first": 26,
+            "last": 40,
+            "maxRight": 233.2,
+            "chars": "(wwwwwwwwwwwwww",
+            "outBy": -9.8
+          },
+          {
+            "y": 281,
+            "first": 41,
+            "last": 55,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 306,
+            "first": 56,
+            "last": 70,
+            "maxRight": 234.9,
+            "chars": "wywwwwwwwwwwwww",
+            "outBy": -8.1
+          },
+          {
+            "y": 331,
+            "first": 71,
+            "last": 85,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 355,
+            "first": 86,
+            "last": 91,
+            "maxRight": 116.6,
+            "chars": "wwwwa)",
+            "outBy": -126.4
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "y",
+          "left": 63.5,
+          "right": 72,
+          "top": 305.8,
+          "bottom": 325.8,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      }
+    },
+    "webkit": {
+      "lightLongA": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 997.4,
+          "right": 1131.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 134,
+          "h": 130.2
+        },
+        "triggerRect": {
+          "x": 963.4,
+          "right": 1163.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 200,
+          "h": 130.2
+        },
+        "scrollWidth": 134,
+        "clientWidth": 134,
+        "lines": [
+          {
+            "y": 152,
+            "first": 0,
+            "last": 10,
+            "maxRight": 1060.1,
+            "chars": "Operations ",
+            "outBy": -71.3
+          },
+          {
+            "y": 170,
+            "first": 11,
+            "last": 25,
+            "maxRight": 1073.8,
+            "chars": "reconciliation ",
+            "outBy": -57.6
+          },
+          {
+            "y": 189,
+            "first": 26,
+            "last": 39,
+            "maxRight": 1124.7,
+            "chars": "(wwwwwwwwwwwww",
+            "outBy": -6.7
+          },
+          {
+            "y": 208,
+            "first": 40,
+            "last": 53,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 226,
+            "first": 54,
+            "last": 67,
+            "maxRight": 1126.4,
+            "chars": "wwwxwwwwwwwwww",
+            "outBy": -5
+          },
+          {
+            "y": 245,
+            "first": 68,
+            "last": 81,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 263,
+            "first": 82,
+            "last": 91,
+            "maxRight": 1084.2,
+            "chars": "wwwwwwwwa)",
+            "outBy": -47.2
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "x",
+          "left": 1025.4,
+          "right": 1033.4,
+          "top": 226.2,
+          "bottom": 241.2,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      },
+      "lightLongB": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 997.4,
+          "right": 1131.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 134,
+          "h": 130.2
+        },
+        "triggerRect": {
+          "x": 963.4,
+          "right": 1163.4,
+          "y": 150,
+          "bottom": 280.2,
+          "w": 200,
+          "h": 130.2
+        },
+        "scrollWidth": 134,
+        "clientWidth": 134,
+        "lines": [
+          {
+            "y": 152,
+            "first": 0,
+            "last": 10,
+            "maxRight": 1060.1,
+            "chars": "Operations ",
+            "outBy": -71.3
+          },
+          {
+            "y": 170,
+            "first": 11,
+            "last": 25,
+            "maxRight": 1073.8,
+            "chars": "reconciliation ",
+            "outBy": -57.6
+          },
+          {
+            "y": 189,
+            "first": 26,
+            "last": 39,
+            "maxRight": 1124.7,
+            "chars": "(wwwwwwwwwwwww",
+            "outBy": -6.7
+          },
+          {
+            "y": 208,
+            "first": 40,
+            "last": 53,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 226,
+            "first": 54,
+            "last": 67,
+            "maxRight": 1125.9,
+            "chars": "wwwywwwwwwwwww",
+            "outBy": -5.5
+          },
+          {
+            "y": 245,
+            "first": 68,
+            "last": 81,
+            "maxRight": 1129,
+            "chars": "wwwwwwwwwwwwww",
+            "outBy": -2.4
+          },
+          {
+            "y": 263,
+            "first": 82,
+            "last": 91,
+            "maxRight": 1084.2,
+            "chars": "wwwwwwwwa)",
+            "outBy": -47.2
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "y",
+          "left": 1025.4,
+          "right": 1032.4,
+          "top": 226.2,
+          "bottom": 241.2,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      },
+      "phoneLongA": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 51,
+          "right": 243,
+          "y": 229.4,
+          "bottom": 378.2,
+          "w": 192,
+          "h": 148.8
+        },
+        "triggerRect": {
+          "x": 16,
+          "right": 584,
+          "y": 228.4,
+          "bottom": 379.2,
+          "w": 568,
+          "h": 150.8
+        },
+        "scrollWidth": 192,
+        "clientWidth": 192,
+        "lines": [
+          {
+            "y": 232,
+            "first": 0,
+            "last": 25,
+            "maxRight": 239.6,
+            "chars": "Operations reconciliation ",
+            "outBy": -3.4
+          },
+          {
+            "y": 257,
+            "first": 26,
+            "last": 40,
+            "maxRight": 233.2,
+            "chars": "(wwwwwwwwwwwwww",
+            "outBy": -9.8
+          },
+          {
+            "y": 281,
+            "first": 41,
+            "last": 55,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 306,
+            "first": 56,
+            "last": 70,
+            "maxRight": 235.5,
+            "chars": "wxwwwwwwwwwwwww",
+            "outBy": -7.5
+          },
+          {
+            "y": 331,
+            "first": 71,
+            "last": 85,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 356,
+            "first": 86,
+            "last": 91,
+            "maxRight": 116.6,
+            "chars": "wwwwa)",
+            "outBy": -126.4
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "x",
+          "left": 63,
+          "right": 73,
+          "top": 306.2,
+          "bottom": 326.2,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      },
+      "phoneLongB": {
+        "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+        "textLength": 92,
+        "idIndexStart": 27,
+        "labelRect": {
+          "x": 51,
+          "right": 243,
+          "y": 229.4,
+          "bottom": 378.2,
+          "w": 192,
+          "h": 148.8
+        },
+        "triggerRect": {
+          "x": 16,
+          "right": 584,
+          "y": 228.4,
+          "bottom": 379.2,
+          "w": 568,
+          "h": 150.8
+        },
+        "scrollWidth": 192,
+        "clientWidth": 192,
+        "lines": [
+          {
+            "y": 232,
+            "first": 0,
+            "last": 25,
+            "maxRight": 239.6,
+            "chars": "Operations reconciliation ",
+            "outBy": -3.4
+          },
+          {
+            "y": 257,
+            "first": 26,
+            "last": 40,
+            "maxRight": 233.2,
+            "chars": "(wwwwwwwwwwwwww",
+            "outBy": -9.8
+          },
+          {
+            "y": 281,
+            "first": 41,
+            "last": 55,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 306,
+            "first": 56,
+            "last": 70,
+            "maxRight": 234.9,
+            "chars": "wywwwwwwwwwwwww",
+            "outBy": -8.1
+          },
+          {
+            "y": 331,
+            "first": 71,
+            "last": 85,
+            "maxRight": 238.9,
+            "chars": "wwwwwwwwwwwwwww",
+            "outBy": -4.1
+          },
+          {
+            "y": 356,
+            "first": 86,
+            "last": 91,
+            "maxRight": 116.6,
+            "chars": "wwwwa)",
+            "outBy": -126.4
+          }
+        ],
+        "clippedIndices": [],
+        "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0",
+        "midChar": {
+          "index": 57,
+          "idIndex": 30,
+          "c": "y",
+          "left": 63,
+          "right": 72,
+          "top": 306.2,
+          "bottom": 326.2,
+          "outLabel": false,
+          "outTrigger": false
+        }
+      }
+    }
+  }
+}
