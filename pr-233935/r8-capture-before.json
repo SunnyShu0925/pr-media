@@ -1,0 +1,776 @@
+{
+  "round": "r8",
+  "port": 19718,
+  "repo": "/repo",
+  "headSha": "2ca3d991cbfa51024ca0859da3c614548c439858",
+  "ids": {
+    "a": {
+      "id": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+      "length": 64,
+      "distinguishingIndex": 30,
+      "tail": "a"
+    },
+    "b": {
+      "id": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+      "length": 64,
+      "distinguishingIndex": 30,
+      "tail": "a"
+    }
+  },
+  "longName": {
+    "id": "long-name-agent",
+    "length": 500
+  },
+  "engines": {
+    "chromium": {
+      "scenarios": {
+        "pickerOverlay": {
+          "file": "/ev/frames-r8-before/r8-chromium-picker-overlay.png",
+          "pass": true,
+          "options": [
+            {
+              "value": "",
+              "text": "All agents"
+            },
+            {
+              "value": "main",
+              "text": "Morgan"
+            },
+            {
+              "value": "long-name-agent",
+              "text": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+            },
+            {
+              "value": "ops-filler-01",
+              "text": "Ops filler 01"
+            },
+            {
+              "value": "ops-filler-02",
+              "text": "Ops filler 02"
+            },
+            {
+              "value": "ops-filler-03",
+              "text": "Ops filler 03"
+            },
+            {
+              "value": "ops-filler-04",
+              "text": "Ops filler 04"
+            },
+            {
+              "value": "ops-filler-05",
+              "text": "Ops filler 05"
+            },
+            {
+              "value": "ops-filler-06",
+              "text": "Ops filler 06"
+            },
+            {
+              "value": "ops-filler-07",
+              "text": "Ops filler 07"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            }
+          ],
+          "bothVisibleWithFullIds": true
+        },
+        "search": {
+          "file": "/ev/frames-r8-before/r8-chromium-search.png",
+          "pass": true,
+          "term": "reconciliation",
+          "options": [
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            }
+          ]
+        },
+        "searchLongName": {
+          "file": "/ev/frames-r8-before/r8-chromium-search-long-name.png",
+          "pass": true,
+          "term": "40 w chars",
+          "optionCount": 1,
+          "longNameOptionText": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+        },
+        "lightLongA": {
+          "file": "/ev/frames-r8-before/r8-chromium-light-long-a-scope-selected.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 134,
+          "clientWidth": 134,
+          "clippedCount": 0,
+          "lineCount": 7,
+          "triggerRect": {
+            "x": 963.4,
+            "right": 1163.4,
+            "y": 150,
+            "bottom": 280.2,
+            "w": 200,
+            "h": 130.2
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "x",
+            "left": 1025.6,
+            "right": 1032.5,
+            "top": 225.4,
+            "bottom": 240.4,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "lightLongB": {
+          "file": "/ev/frames-r8-before/r8-chromium-light-long-b-scope-selected.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 134,
+          "clientWidth": 134,
+          "clippedCount": 0,
+          "lineCount": 7,
+          "triggerRect": {
+            "x": 963.4,
+            "right": 1163.4,
+            "y": 150,
+            "bottom": 280.2,
+            "w": 200,
+            "h": 130.2
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "y",
+            "left": 1025.6,
+            "right": 1032,
+            "top": 225.4,
+            "bottom": 240.4,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "desktopLongName": {
+          "file": "/ev/frames-r8-before/r8-chromium-desktop-long-name.png",
+          "pass": false,
+          "textLength": 500,
+          "labelRect": {
+            "w": 134,
+            "h": 669.4
+          },
+          "triggerRect": {
+            "w": 200,
+            "h": 669.4
+          },
+          "textLines": 36,
+          "glyphsOutsideLabel": 0,
+          "scrollWidth": 134,
+          "clientWidth": 134,
+          "lineClamp": "none",
+          "display": "block",
+          "viewportHeight": 0,
+          "shellHeight": 584,
+          "windowHeight": 600,
+          "cardFound": true,
+          "cardRect": {
+            "top": 891.4,
+            "bottom": 1031.1,
+            "h": 139.7
+          },
+          "cardInsideViewport": false,
+          "expectedMaxTriggerHeight": 220,
+          "expectedLineClamp": "8"
+        },
+        "darkShort": {
+          "file": "/ev/frames-r8-before/r8-chromium-dark-short-scope-selected.png",
+          "pass": true,
+          "height": 26,
+          "cssHeight": "26px",
+          "minHeight": "26px",
+          "labelText": "Morgan",
+          "theme": {
+            "mode": "dark",
+            "themeId": "claw"
+          },
+          "expectedHeightRange": [
+            25.5,
+            27
+          ]
+        },
+        "phoneLongA": {
+          "file": "/ev/frames-r8-before/r8-chromium-phone-long-a-trigger.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 192,
+          "clientWidth": 192,
+          "clippedCount": 0,
+          "lineCount": 6,
+          "triggerRect": {
+            "x": 16,
+            "right": 584,
+            "y": 228.4,
+            "bottom": 379.2,
+            "w": 568,
+            "h": 150.8
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "x",
+            "left": 63.5,
+            "right": 72.6,
+            "top": 305.8,
+            "bottom": 325.8,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "phoneLongB": {
+          "file": "/ev/frames-r8-before/r8-chromium-phone-long-b-trigger.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 192,
+          "clientWidth": 192,
+          "clippedCount": 0,
+          "lineCount": 6,
+          "triggerRect": {
+            "x": 16,
+            "right": 584,
+            "y": 228.4,
+            "bottom": 379.2,
+            "w": 568,
+            "h": 150.8
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "y",
+            "left": 63.5,
+            "right": 72,
+            "top": 305.8,
+            "bottom": 325.8,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "phonePickerOverlay": {
+          "file": "/ev/frames-r8-before/r8-chromium-phone-picker-overlay.png",
+          "pass": true,
+          "options": [
+            {
+              "value": "",
+              "text": "All agents"
+            },
+            {
+              "value": "main",
+              "text": "Morgan"
+            },
+            {
+              "value": "long-name-agent",
+              "text": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+            },
+            {
+              "value": "ops-filler-01",
+              "text": "Ops filler 01"
+            },
+            {
+              "value": "ops-filler-02",
+              "text": "Ops filler 02"
+            },
+            {
+              "value": "ops-filler-03",
+              "text": "Ops filler 03"
+            },
+            {
+              "value": "ops-filler-04",
+              "text": "Ops filler 04"
+            },
+            {
+              "value": "ops-filler-05",
+              "text": "Ops filler 05"
+            },
+            {
+              "value": "ops-filler-06",
+              "text": "Ops filler 06"
+            },
+            {
+              "value": "ops-filler-07",
+              "text": "Ops filler 07"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            }
+          ]
+        },
+        "phoneChipLongId": {
+          "file": "/ev/frames-r8-before/r8-chromium-phone-chip-long-id.png",
+          "pass": true,
+          "text": "Agent: Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "textLength": 99,
+          "labelRect": {
+            "w": 280,
+            "h": 72
+          },
+          "chipRect": {
+            "w": 320,
+            "h": 78
+          },
+          "textLines": 4,
+          "glyphsOutsideLabel": 0,
+          "midChar": {
+            "c": "y",
+            "left": 26,
+            "right": 32.2,
+            "outLabel": false
+          },
+          "lineClamp": "none",
+          "display": "block",
+          "expectedMaxChipHeight": 100
+        },
+        "phoneLongName": {
+          "triggerFile": "/ev/frames-r8-before/r8-chromium-phone-long-name-trigger.png",
+          "chipFile": "/ev/frames-r8-before/r8-chromium-phone-long-name-chip.png",
+          "pass": false,
+          "trigger": {
+            "labelRect": {
+              "w": 192,
+              "h": 843.1
+            },
+            "triggerRect": {
+              "w": 568,
+              "h": 845.1
+            },
+            "lineClamp": "none",
+            "display": "block",
+            "textLength": 500
+          },
+          "chip": {
+            "textLength": 507,
+            "labelRect": {
+              "w": 280,
+              "h": 324
+            },
+            "chipRect": {
+              "w": 320,
+              "h": 330
+            },
+            "lineClamp": "none",
+            "display": "block"
+          },
+          "expectedMaxTriggerHeight": 220,
+          "expectedMaxChipHeight": 100
+        },
+        "chipCleared": {
+          "file": "/ev/frames-r8-before/r8-chromium-chip-cleared.png",
+          "pass": true,
+          "chipBefore": true,
+          "chipAfter": false,
+          "triggerText": "All agents"
+        }
+      },
+      "gotoStatus": 200,
+      "pass": false
+    },
+    "webkit": {
+      "scenarios": {
+        "pickerOverlay": {
+          "file": "/ev/frames-r8-before/r8-webkit-picker-overlay.png",
+          "pass": true,
+          "options": [
+            {
+              "value": "",
+              "text": "All agents"
+            },
+            {
+              "value": "main",
+              "text": "Morgan"
+            },
+            {
+              "value": "long-name-agent",
+              "text": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+            },
+            {
+              "value": "ops-filler-01",
+              "text": "Ops filler 01"
+            },
+            {
+              "value": "ops-filler-02",
+              "text": "Ops filler 02"
+            },
+            {
+              "value": "ops-filler-03",
+              "text": "Ops filler 03"
+            },
+            {
+              "value": "ops-filler-04",
+              "text": "Ops filler 04"
+            },
+            {
+              "value": "ops-filler-05",
+              "text": "Ops filler 05"
+            },
+            {
+              "value": "ops-filler-06",
+              "text": "Ops filler 06"
+            },
+            {
+              "value": "ops-filler-07",
+              "text": "Ops filler 07"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            }
+          ],
+          "bothVisibleWithFullIds": true
+        },
+        "search": {
+          "file": "/ev/frames-r8-before/r8-webkit-search.png",
+          "pass": true,
+          "term": "reconciliation",
+          "options": [
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            }
+          ]
+        },
+        "searchLongName": {
+          "file": "/ev/frames-r8-before/r8-webkit-search-long-name.png",
+          "pass": true,
+          "term": "40 w chars",
+          "optionCount": 1,
+          "longNameOptionText": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+        },
+        "lightLongA": {
+          "file": "/ev/frames-r8-before/r8-webkit-light-long-a-scope-selected.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 134,
+          "clientWidth": 134,
+          "clippedCount": 0,
+          "lineCount": 7,
+          "triggerRect": {
+            "x": 963.4,
+            "right": 1163.4,
+            "y": 150,
+            "bottom": 280.2,
+            "w": 200,
+            "h": 130.2
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "x",
+            "left": 1025.4,
+            "right": 1033.4,
+            "top": 226.2,
+            "bottom": 241.2,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "lightLongB": {
+          "file": "/ev/frames-r8-before/r8-webkit-light-long-b-scope-selected.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 134,
+          "clientWidth": 134,
+          "clippedCount": 0,
+          "lineCount": 7,
+          "triggerRect": {
+            "x": 963.4,
+            "right": 1163.4,
+            "y": 150,
+            "bottom": 280.2,
+            "w": 200,
+            "h": 130.2
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "y",
+            "left": 1025.4,
+            "right": 1032.4,
+            "top": 226.2,
+            "bottom": 241.2,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "desktopLongName": {
+          "file": "/ev/frames-r8-before/r8-webkit-desktop-long-name.png",
+          "pass": false,
+          "textLength": 500,
+          "labelRect": {
+            "w": 134,
+            "h": 669.4
+          },
+          "triggerRect": {
+            "w": 200,
+            "h": 669.4
+          },
+          "textLines": 36,
+          "glyphsOutsideLabel": 0,
+          "scrollWidth": 134,
+          "clientWidth": 134,
+          "lineClamp": "none",
+          "display": "block",
+          "viewportHeight": 0,
+          "shellHeight": 584,
+          "windowHeight": 600,
+          "cardFound": true,
+          "cardRect": {
+            "top": 891.4,
+            "bottom": 1030.4,
+            "h": 139
+          },
+          "cardInsideViewport": false,
+          "expectedMaxTriggerHeight": 220,
+          "expectedLineClamp": "8"
+        },
+        "darkShort": {
+          "file": "/ev/frames-r8-before/r8-webkit-dark-short-scope-selected.png",
+          "pass": true,
+          "height": 26,
+          "cssHeight": "26px",
+          "minHeight": "26px",
+          "labelText": "Morgan",
+          "theme": {
+            "mode": "dark",
+            "themeId": "claw"
+          },
+          "expectedHeightRange": [
+            25.5,
+            27
+          ]
+        },
+        "phoneLongA": {
+          "file": "/ev/frames-r8-before/r8-webkit-phone-long-a-trigger.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 192,
+          "clientWidth": 192,
+          "clippedCount": 0,
+          "lineCount": 6,
+          "triggerRect": {
+            "x": 16,
+            "right": 584,
+            "y": 228.4,
+            "bottom": 379.2,
+            "w": 568,
+            "h": 150.8
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "x",
+            "left": 63,
+            "right": 73,
+            "top": 306.2,
+            "bottom": 326.2,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "phoneLongB": {
+          "file": "/ev/frames-r8-before/r8-webkit-phone-long-b-trigger.png",
+          "pass": true,
+          "reasons": [],
+          "labelText": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "scrollWidth": 192,
+          "clientWidth": 192,
+          "clippedCount": 0,
+          "lineCount": 6,
+          "triggerRect": {
+            "x": 16,
+            "right": 584,
+            "y": 228.4,
+            "bottom": 379.2,
+            "w": 568,
+            "h": 150.8
+          },
+          "midChar": {
+            "index": 57,
+            "idIndex": 30,
+            "c": "y",
+            "left": 63,
+            "right": 72,
+            "top": 306.2,
+            "bottom": 326.2,
+            "outLabel": false,
+            "outTrigger": false
+          },
+          "fontFeatureSettings": "\"calt\" 0, \"clig\" 0, \"kern\" 0, \"liga\" 0"
+        },
+        "phonePickerOverlay": {
+          "file": "/ev/frames-r8-before/r8-webkit-phone-picker-overlay.png",
+          "pass": true,
+          "options": [
+            {
+              "value": "",
+              "text": "All agents"
+            },
+            {
+              "value": "main",
+              "text": "Morgan"
+            },
+            {
+              "value": "long-name-agent",
+              "text": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+            },
+            {
+              "value": "ops-filler-01",
+              "text": "Ops filler 01"
+            },
+            {
+              "value": "ops-filler-02",
+              "text": "Ops filler 02"
+            },
+            {
+              "value": "ops-filler-03",
+              "text": "Ops filler 03"
+            },
+            {
+              "value": "ops-filler-04",
+              "text": "Ops filler 04"
+            },
+            {
+              "value": "ops-filler-05",
+              "text": "Ops filler 05"
+            },
+            {
+              "value": "ops-filler-06",
+              "text": "Ops filler 06"
+            },
+            {
+              "value": "ops-filler-07",
+              "text": "Ops filler 07"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            },
+            {
+              "value": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa",
+              "text": "Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)"
+            }
+          ]
+        },
+        "phoneChipLongId": {
+          "file": "/ev/frames-r8-before/r8-webkit-phone-chip-long-id.png",
+          "pass": true,
+          "text": "Agent: Operations reconciliation (wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwywwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwa)",
+          "textLength": 99,
+          "labelRect": {
+            "w": 280,
+            "h": 72
+          },
+          "chipRect": {
+            "w": 320,
+            "h": 78
+          },
+          "textLines": 4,
+          "glyphsOutsideLabel": 0,
+          "midChar": {
+            "c": "y",
+            "left": 26,
+            "right": 33,
+            "outLabel": false
+          },
+          "lineClamp": "none",
+          "display": "block",
+          "expectedMaxChipHeight": 100
+        },
+        "phoneLongName": {
+          "triggerFile": "/ev/frames-r8-before/r8-webkit-phone-long-name-trigger.png",
+          "chipFile": "/ev/frames-r8-before/r8-webkit-phone-long-name-chip.png",
+          "pass": false,
+          "trigger": {
+            "labelRect": {
+              "w": 192,
+              "h": 843.1
+            },
+            "triggerRect": {
+              "w": 560,
+              "h": 845.1
+            },
+            "lineClamp": "none",
+            "display": "block",
+            "textLength": 500
+          },
+          "chip": {
+            "textLength": 507,
+            "labelRect": {
+              "w": 280,
+              "h": 324
+            },
+            "chipRect": {
+              "w": 320,
+              "h": 330
+            },
+            "lineClamp": "none",
+            "display": "block"
+          },
+          "expectedMaxTriggerHeight": 220,
+          "expectedMaxChipHeight": 100
+        },
+        "chipCleared": {
+          "file": "/ev/frames-r8-before/r8-webkit-chip-cleared.png",
+          "pass": true,
+          "chipBefore": true,
+          "chipAfter": false,
+          "triggerText": "All agents"
+        }
+      },
+      "gotoStatus": 200,
+      "pass": false
+    }
+  },
+  "version": "OpenClaw 2026.12.21 (2ca3d99)",
+  "seedCard": {
+    "code": 0,
+    "stdout": "{\n  \"card\": {\n    \"id\": \"5f38847f-2e70-4e57-ba8a-9ab1d1aa11d3\",\n    \"title\": \"Proof card for r7 long labels\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 1000,\n  "
+  },
+  "seedLongNameCard": {
+    "code": 0,
+    "stdout": "{\n  \"card\": {\n    \"id\": \"a86c7ea1-b709-456b-84a2-1ec16313765f\",\n    \"title\": \"Proof card for long display name\",\n    \"status\": \"todo\",\n    \"priority\": \"normal\",\n    \"labels\": [],\n    \"position\": 2000,"
+  },
+  "ready": true,
+  "dashboardOk": true,
+  "gatewayLogTail": "workerHeapSource=cached\n[gateway] startup phase: gateway.server-start-import starting total=21072.6ms\n[gateway] startup phase: gateway.server-start-import 3033.6ms total=24106.2ms start=21072.6ms rssMb=727.8 heapUsedMb=247.7 workers=7 workerHeapSamples=6/7 workerHeapMb=253.9 workerHeapSource=cached\n"
+}
